@@ -1,0 +1,11 @@
+Nivel_Quantizacao,Bits_Por_Peso_Aprox,Tipo,Artigos_IDs,Frequencia_n_de_4,Frequencia_Pct,Papel_Tipico_Literatura
+FP16 / BF16,16.0,Baseline (sem quantizacao),"A6, A7, A8, A9",4,100%,Linha de base obrigatoria para medir perda de qualidade
+Q4_K_M,~4.89,K-quant (4-bit medio),"A6, A7, A8, A9",4,100%,Mais usado e recomendado (ponto otimo Pareto entre tamanho/velocidade/qualidade)
+Q8_0,~8.50,Legado (8-bit),"A6, A7",2,50%,Referencia quase sem perda (near-lossless)
+Q4_0,~4.50,Legado (4-bit),"A6, A7",2,50%,Baseline historico de 4-bit para comparacao contra K-quants
+Q5_K_M,~5.70,K-quant (5-bit medio),"A7 (e familia K-quant em A6)",1,25%,Equilibrio superior quando ha folga de RAM/VRAM
+Q6_K,~6.60,K-quant (6-bit),"A7 (e familia K-quant em A6)",1,25%,Qualidade muito proxima a Q8_0/FP16 com menor memoria
+Q5_0,~5.50,Legado (5-bit),A7,1,25%,Comparacao entre legado 5-bit e K-quant 5-bit
+Q3_K_M,~3.90,K-quant (3-bit medio),"A7 (e familia K-quant em A6)",1,25%,Limiar onde a degradacao em raciocinio/codigo se acentua
+Q2_K,~2.6-3.3,K-quant (2-bit),"A7 (e familia K-quant em A6)",1,25%,Teste de compressao extrema (forte queda de qualidade)
+IQ* (IQ4_XS / IQ3_XS),~2.1-4.2,Importance Matrix (I-quant),"A6 (e imatrix em A9)",1,25%,Compressao agressiva com matriz de importancia

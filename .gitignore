@@ -1,0 +1,7 @@
+# Arquivos temporários do SO e Office
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*.xlsx
+~$*.docx
+*.tmp

@@ -1,0 +1,11 @@
+ID,Criterio,Descricao_Regra_Corte,Justificativa,Referencias_ID_Autor_Ano
+C1,Faixa de parametros (tamanho),"Modelos entre 1B e 8B (ou ate 10B) parametros; foco edge entre 0.5B-5B",Define o escopo de SLM viavel para execucao em hardware comum/local,"Lu et al. (2025) [A1]; Zhang et al. (2025) [A3]; Corradini et al. (2025) [A5]"
+C2,Licenca / Open-weights,"Licenca permissiva/aberta (Apache 2.0, MIT, Llama Community, Gemma)","Permite download local, conversao para GGUF, quantizacao e reprodutibilidade","Lu et al. (2025) [A1]; Wang et al. (2025) [A4]"
+C3,Compatibilidade com llama.cpp (GGUF),Suporte oficial ou conversao estavel para o formato GGUF,Requisito tecnico para executar os niveis de quantizacao do bloco B2,"Sparrenberg et al. (2025) [A6]; Kurt (2026) [A7]"
+C4,Diversidade de familias/arquiteturas,"Incluir familias distintas (Llama, Qwen, Phi, Gemma, SmolLM)",Evita vies de arquitetura unica (variacao de memoria e KV cache),"Lu et al. (2025) [A1]; Pham et al. (2025) [A2]; Wang et al. (2025) [A4]"
+C5,Desempenho em benchmarks padrao,"Resultados competitivos em MMLU, GSM8K, ARC, HellaSwag, HumanEval",Garante qualidade minima antes de aplicar compressao/quantizacao,"Lu et al. (2025) [A1]; Pham et al. (2025) [A2]; Wang et al. (2025) [A4]; Corradini et al. (2025) [A5]"
+C6,Pegada de memoria (RAM/VRAM + KV cache),Modelo + janela de contexto devem caber no hardware-alvo sem swap/OOM,Principal gargalo pratico para inferencia local/edge,"Lu et al. (2025) [A1]; Pham et al. (2025) [A2]; Sparrenberg et al. (2025) [A6]"
+C7,Latencia e velocidade de inferencia,TTFT e taxa de geracao (tokens/s) compativeis com uso interativo,Determina viabilidade de uso real em CPU/GPU domestica,"Lu et al. (2025) [A1]; Pham et al. (2025) [A2]; Zhang et al. (2025) [A3]"
+C8,Suporte a idioma / capacidade multilingue,Retencao de qualidade em portugues/ingles sob quantizacao,Relevante para tarefas fora do ingles e validacao de K-quants,"Borgersen & Goodwin (2025) [A9]"
+C9,Confiabilidade e seguranca (opcional),"Baixa alucinacao e preservacao de alinhamento (TruthfulQA, SafetyBench)",Importante para aplicacoes locais com dados sensiveis,"Wang et al. (2025) [A4]; Egashira et al. (2025) [A8]"
+C10,Eficiencia energetica (opcional),Consumo em Watts/Joules por inferencia,Relevante se o experimento incluir restricao de energia/edge,"Pham et al. (2025) [A2]; Lu et al. (2025) [A1]"

@@ -1,0 +1,7 @@
+Modelo_Candidato,Familia,Parametros_C1,Licenca_C2,Suporte_GGUF_C3,Benchmarks_C5,Multilingue_PT_C8,Cabe_Hardware_C6,Selecionado,Observacoes
+Llama 3.2 3B Instruct,Meta,3B,Llama 3.2,Sim,Forte em instrucao/raciocinio,Sim,Sim (~2 GB em Q4_K_M),Sim,"Citado em A1, A8"
+Llama 3.1 8B Instruct,Meta,8B,Llama 3.1,Sim,Referencia da faixa 8B,Sim,Verificar (~4.7 GB em Q4_K_M),Sim,"Modelo base do estudo unificado A7"
+Qwen 2.5 3B / 7B Instruct,Alibaba,3B / 7B,Apache 2.0,Sim,Excelente em MMLU/GSM8K/codigo,Forte,Sim (~2-4.5 GB em Q4_K_M),Sim,"Citado em A1, A8"
+Phi-3.5 / Phi-4 Mini,Microsoft,3.8B,MIT,Sim,Muito forte em raciocinio/math,Moderado,Sim (~2.3 GB em Q4_K_M),Sim,"Citado em A1"
+Gemma 2 2B / 9B IT,Google,2B / 9B,Gemma,Sim,Forte para o porte,Sim,Sim (2B: ~1.6 GB em Q4_K_M),Sim,"Citado em A1"
+SmolLM2 1.7B Instruct,HuggingFace,1.7B,Apache 2.0,Sim,Bom para ultra-leve (<2B),Basico,Sim (~1.1 GB em Q4_K_M),Opcional,"Bom para faixa sub-2B (A1)"
