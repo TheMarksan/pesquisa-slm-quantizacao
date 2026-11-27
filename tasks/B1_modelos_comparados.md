@@ -2,7 +2,6 @@
 
 - **Início:** 16/11/2026
 - **Prazo:** 27/11/2026
-- **Responsável:** FR
 
 ## Checklist de Atividades
 - [x] Definir bases de busca (ACM DL, EI Compendex, IEEE Xplore, ScienceDirect, Scopus, Springer Link, Web of Science) e strings de busca
