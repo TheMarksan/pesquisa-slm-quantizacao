@@ -28,13 +28,3 @@ pesquisa-slm-quantizacao/
 │   └── 05_frequencia_quantizacao.csv    # Entrega B2: frequência de níveis na literatura
 └── README.md
 ```
-
-## Fluxo de Atualização
-1. Salve novos PDFs em `assets/artigos/b1/` ou `assets/artigos/b2/` (ex.: `A6_Sparrenberg_2025.pdf`).
-2. Atualize os registros em `resultados/` (CSVs, `tabelas_pesquisa.md` e `notas.md`).
-3. Atualize o checklist em `tasks/`.
-4. Registre a atualização no Git:
-   ```bash
-   git add .
-   git commit -m "Atualiza levantamento B1/B2"
-   ```
